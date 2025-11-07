@@ -1,0 +1,19 @@
+{
+  "todolist": [
+    {
+      "id": "449959a3-c74e-428b-baf2-cb078fdae69a",
+      "content": "gdfadf",
+      "complete": false
+    },
+    {
+      "id": "510ebdec-5fcc-4353-8368-4eb0703c96f7",
+      "content": "erer",
+      "complete": false
+    },
+    {
+      "id": "5230985d-e8d5-4cde-97e9-ac53811382c7",
+      "content": "hello world",
+      "complete": false
+    }
+  ]
+}
